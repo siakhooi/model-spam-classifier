@@ -1,0 +1,29 @@
+{
+	"name": "Jupyter AI Development Dev Container",
+	"image": "siakhooi/devcontainer:jupyter312",
+	"remoteUser": "maui",
+	"containerUser": "maui",
+	"updateRemoteUserUID": true,
+	"features": {},
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"lfm.vscode-makefile-term",
+				"es6kr.vscode-makefile-term",
+				"mechatroner.rainbow-csv",
+				"ms-python.python",
+				"ms-python.debugpy",
+				"ms-python.black-formatter",
+				"ms-toolsai.jupyter-ai",
+				"ms-toolsai.jupyter"
+			]
+		}
+	},
+	"mounts": [
+		"source=/var/run/docker.sock,target=/var/run/docker.sock,type=bind"
+	],
+	"remoteEnv": {
+		"REQUESTS_CA_BUNDLE": "/etc/ssl/certs/ca-certificates.crt",
+		"LOCAL_WORKSPACE_FOLDER": "${localWorkspaceFolder}"
+	}
+}
